@@ -1,5 +1,6 @@
 @tool
 extends Resource
+class_name TileRegistry
 
 @export var tiles: Dictionary = {}
 

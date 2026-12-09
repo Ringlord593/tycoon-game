@@ -1,4 +1,5 @@
 extends Resource
+class_name TileType
 
 @export var id: String
 @export var display_name: String

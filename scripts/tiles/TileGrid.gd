@@ -1,4 +1,5 @@
 extends Node
+class_name TileGrid
 
 @export var width := 64
 @export var height := 64
