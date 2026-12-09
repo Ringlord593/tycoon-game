@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://6te7bblh6ro8"]
+
+[ext_resource type="Script" uid="uid://drtptnd0s1578" path="res://scripts/tiles/TileType.gd" id="1_y1qrt"]
+
+[resource]
+script = ExtResource("1_y1qrt")
+id = "base"
+display_name = "None"

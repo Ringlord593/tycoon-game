@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3 uid="uid://dg1yclgk5tj0r"]
+
+[ext_resource type="Script" uid="uid://drtptnd0s1578" path="res://scripts/tiles/TileType.gd" id="1_7kts5"]
+
+[resource]
+script = ExtResource("1_7kts5")
+id = "exit"
+display_name = "Exit"
+movable = true
+editable = true

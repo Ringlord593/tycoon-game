@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="TycoonGame"
+run/main_scene="uid://b2q0qwft8pdev"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+TileRegistry="*uid://bs2m745ofpehh"
 
 [display]
 
@@ -25,7 +30,7 @@ project/assembly_name="TycoonGame"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/map_editor/plugin.cfg")
+enabled=PackedStringArray()
 
 [physics]
 
