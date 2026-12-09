@@ -1,0 +1,6 @@
+[gd_resource type="Resource" format=3 uid="uid://bs2m745ofpehh"]
+
+[ext_resource type="Script" uid="uid://ds2a2o4iibb4r" path="res://scripts/tiles/TileRegistry.gd" id="1_tqna0"]
+
+[resource]
+script = ExtResource("1_tqna0")

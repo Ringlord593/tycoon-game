@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://r4t3htdbk6rp"]
+
+[ext_resource type="Script" uid="uid://drtptnd0s1578" path="res://scripts/tiles/TileType.gd" id="1_0c743"]
+
+[resource]
+script = ExtResource("1_0c743")
+id = "entry"
+display_name = "Entry"
+editable = true
